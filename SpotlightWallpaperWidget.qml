@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -278,7 +279,7 @@ PluginComponent {
             implicitHeight: root.iconSize
             anchors.verticalCenter: parent.verticalCenter
 
-            DankIcon {
+            DIcon {
                 id: hIcon
                 name: root.iconName
                 size: root.iconSize
@@ -307,7 +308,7 @@ PluginComponent {
             implicitHeight: root.iconSize
             anchors.horizontalCenter: parent.horizontalCenter
 
-            DankIcon {
+            DIcon {
                 id: vIcon
                 name: root.iconName
                 size: root.iconSize
@@ -368,7 +369,7 @@ PluginComponent {
                     font.pixelSize: Theme.fontSizeSmall
                 }
 
-                DankButton {
+                DButton {
                     width: parent.width
                     text: root.busy ? root.statusText : "Fetch New Wallpaper"
                     iconName: root.busy ? "hourglass_empty" : "refresh"
